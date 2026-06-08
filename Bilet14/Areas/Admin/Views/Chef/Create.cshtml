@@ -1,0 +1,48 @@
+﻿
+
+@model CreateChefVM
+
+<div class="container-fluid">
+    <!-- DataTales Example -->
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Chefs Table</h6>
+        </div>
+        <div class="card-body">
+
+
+            <form method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="Fullname">Fullname</label>
+                    <input asp-for="Fullname" class="form-control">
+                    <span asp-validation-for="Fullname" style="color:red"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="Designation">Designation</label>
+                    <input asp-for="Designation" class="form-control">
+                    <span asp-validation-for="Designation" style="color:red"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="Description">Description</label>
+                    <input asp-for="Description" class="form-control">
+                    <span asp-validation-for="Description" style="color:red"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="Photo">Photo</label>
+                    <input asp-for="Photo" class="form-control">
+                    <span asp-validation-for="Photo" style="color:red"></span>
+                </div>
+
+
+
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+
+
+        </div>
+    </div>
+
+</div>
